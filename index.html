@@ -356,7 +356,7 @@
         </div>
         <div class="nav-actions">
           <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch language">EN</button>
-          <a class="ghost-link" href="/cdn-cgi/l/email-protection#8ce7e9f5f9e8ede5ccbdbabfa2efe3e1">Email</a>
+          <a class="ghost-link" href="#" data-email-link>Email</a>
         </div>
       </nav>
     </div>
@@ -378,7 +378,7 @@
             </div>
             <div class="identity-strip">
               <div class="id-card glass"><b><span><span class="zh">姓名</span><span class="en">Name</span></span></b><span><span class="zh">代稞钰</span><span class="en">Henry</span></span></div>
-              <div class="id-card glass"><b><span><span class="zh">邮箱</span><span class="en">Email</span></span></b><span><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="6a010f131f0e0b032a5b5c5944090507">[email&#160;protected]</a></span></div>
+              <div class="id-card glass"><b><span><span class="zh">邮箱</span><span class="en">Email</span></span></b><span><a href="#" data-email-link data-email-link-text><span class="email-render" data-email-text>keyudai [at] 163.com</span></a></span></div>
               <div class="id-card glass"><b><span><span class="zh">电话</span><span class="en">Phone</span></span></b><span>18215723128</span></div>
             </div>
           </div>
@@ -777,7 +777,7 @@
             <h2 id="contact-title"><span class="zh">让我们保持联系。</span><span class="en">Let’s stay in touch.</span></h2>
             <p class="muted-p" style="margin-top:18px"><span class="zh">我关注用户增长、产品运营、数据分析、AI 工具应用与校园创新项目。以下是我的联系方式和实习安排。</span><span class="en">My interests include user growth, product operation, data analysis, AI tool application and campus innovation. My contact details and internship availability are listed below.</span></p>
             <div class="contact-list">
-              <a class="contact-row" href="/cdn-cgi/l/email-protection#543f312d2130353d146562677a373b39"><b><span><span class="zh">邮箱</span><span class="en">Email</span></span></b><span><span class="__cf_email__" data-cfemail="8ee5ebf7fbeaefe7cebfb8bda0ede1e3">[email&#160;protected]</span></span></a>
+              <a class="contact-row" href="#" data-email-link><b><span><span class="zh">邮箱</span><span class="en">Email</span></span></b><span class="email-render" data-email-text>keyudai [at] 163.com</span></a>
               <a class="contact-row" href="tel:18215723128"><b><span><span class="zh">电话</span><span class="en">Phone</span></span></b><span>18215723128</span></a>
               <div class="contact-row"><b><span><span class="zh">到岗时间</span><span class="en">Available From</span></span></b><span><span><span class="zh">7 月中旬</span><span class="en">Mid-July</span></span></span></div>
               <div class="contact-row"><b><span><span class="zh">实习期</span><span class="en">Internship Duration</span></span></b><span><span><span class="zh">3 个月以上</span><span class="en">3+ months</span></span></span></div>
@@ -800,12 +800,23 @@
 
     <footer class="footer">
       <span>© 2026 Henry / 代稞钰</span>
-      <span><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="452e203c3021242c057473766b262a28">[email&#160;protected]</a> · 18215723128</span>
+      <span><a href="#" data-email-link data-email-link-text><span class="email-render" data-email-text>keyudai [at] 163.com</span></a> · 18215723128</span>
     </footer>
   </div>
 
-  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+  <script>
     (() => {
+      const emailUser = 'keyudai';
+      const emailDomain = '163.com';
+      const emailAddress = emailUser + '@' + emailDomain;
+      document.querySelectorAll('[data-email-text]').forEach(el => {
+        el.textContent = emailAddress;
+      });
+      document.querySelectorAll('[data-email-link]').forEach(el => {
+        el.setAttribute('href', 'mailto:' + emailAddress);
+        el.setAttribute('aria-label', 'Send email to ' + emailAddress);
+      });
+
       const root = document.documentElement;
       const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
       const tabs = Array.from(document.querySelectorAll('[data-tab]'));
@@ -1021,7 +1032,6 @@
       animateCounters();
     })();
   </script>
-<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"7939e04a4baf43c8b86a560f74aac60e","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"7939e04a4baf43c8b86a560f74aac60e","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
 </body>
 </html>
